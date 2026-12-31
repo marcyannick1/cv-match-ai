@@ -9,7 +9,7 @@ from transformers import pipeline
 
 from ml.src.parser import extraire_texte
 
-CHEMIN_MODELE = "../models/ner_skills_final"
+CHEMIN_MODELE = "models/ner_skills_final"
 MOTS_PAR_BLOC = 150  # évite de dépasser les 512 tokens de BERT
 
 @lru_cache(maxsize=1)
